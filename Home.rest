@@ -1,10 +1,11 @@
 Welcome to the renault-api wiki!
---------------------------------
+================================
 
 This is a list of the endpoints available, and their characteristics.
 
 Data endpoints:
-===============
+---------------
+
 - battery-status
 - charge-history
 - charge-mode
@@ -14,15 +15,18 @@ Data endpoints:
 - location
 - hvac-history
 - hvac-sessions
-- hvac-status
+- `hvac-status`_
 - hvac-settings
 - lock-status
 - notification-settings
 
 Action endpoints:
-===============
+-----------------
+
 - charge-mode
 - charge-schedule
 - charging-start
 - hvac-start
 - hvac-schedule
+
+.. _hvac-status: https://github.com/hacf-fr/renault-api/wiki/Data-endpoint:-hvac-status
