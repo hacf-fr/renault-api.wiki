@@ -1,6 +1,3 @@
-hvac-status endpoint
-====================
-
 Base url:
 ---------
 
