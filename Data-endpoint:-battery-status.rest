@@ -26,7 +26,7 @@ On Zoe50 (model code X102VE)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * ``batteryTemperature`` appears completely wrong.
-* ``chargingInstantaneousPower`` appears completely wrong.
+* ``chargingInstantaneousPower`` seems to return values in kilowatts, but the values still appear completely wrong.
 
 
 .. _sample return: https://github.com/hacf-fr/renault-api/blob/main/tests/fixtures/kamereon/vehicle_data/battery-status.2.json
