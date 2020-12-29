@@ -6,7 +6,7 @@ This is a list of the endpoints available, and their characteristics.
 Data endpoints:
 ---------------
 
-- battery-status
+- `battery-status`_
 - charge-history
 - charge-mode
 - charges
@@ -29,4 +29,5 @@ Action endpoints:
 - hvac-start
 - hvac-schedule
 
+.. _battery-status: https://github.com/hacf-fr/renault-api/wiki/Data-endpoint:-battery-status
 .. _hvac-status: https://github.com/hacf-fr/renault-api/wiki/Data-endpoint:-hvac-status
